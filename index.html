@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎮 Tic Tac Toe Multiplayer AI</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top, #0f0f1a, #000);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* animated glow background */
+body::before {
+  content: "";
+  position: fixed;
+  width: 200%;
+  height: 200%;
+  top: -50%;
+  left: -50%;
+  background: conic-gradient(#ff00cc, #00e5ff, #ff00cc);
+  animation: rotate 10s linear infinite;
+  opacity: 0.1;
+  z-index: -1;
+}
+
+@keyframes rotate {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.container {
+  text-align: center;
+  padding: 40px;
+  border-radius: 25px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 0 40px rgba(0,255,255,0.3);
+  max-width: 420px;
+  width: 90%;
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  from {opacity:0; transform: scale(0.9);}
+  to {opacity:1; transform: scale(1);}
+}
+
+h1 {
+  font-size: 34px;
+  margin-bottom: 15px;
+  background: linear-gradient(90deg, #ff00cc, #00e5ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+p {
+  font-size: 16px;
+  margin-bottom: 25px;
+  opacity: 0.9;
+}
+
+.btn {
+  display: block;
+  margin: 12px 0;
+  padding: 14px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(45deg, #ff00cc, #00e5ff);
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 0 25px #00e5ff;
+}
+
+.footer {
+  margin-top: 15px;
+  font-size: 12px;
+  opacity: 0.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>🎮 Tic Tac Toe</h1>
+
+  <p>
+    Play with AI 🤖 or challenge your friends online 🔥<br>
+    Real-time multiplayer experience 🚀
+  </p>
+
+  <a class="btn" href="https://tic-tac-toe-multiplayer-ai-xf11.vercel.app" target="_blank">
+    🎮 Play Game Now
+  </a>
+
+  <a class="btn" href="https://github.com/karan061028/tic-tac-toe-multiplayer-ai" target="_blank">
+    💻 View Source Code
+  </a>
+
+  <div class="footer">
+    Built by Karan 🚀
+  </div>
+
+</div>
+
+</body>
+</html>
